@@ -4,9 +4,9 @@ Some data types in Zendesk are constantly receiving new records or updates, such
 
 ## Loading Zendesk Objects
 
-[[[images/Zendesk_ETL_Example_01.png | width = 600px]]](../images/Zendesk_ETL_Example_01.png)
+[[[images/Zendesk_ETL_Example_01.png | width = 600px]]](images/Zendesk_ETL_Example_01.png)
 
 
 ## Loading Ticket Audits
 
-[[[images/Zendesk_ETL_Example_02.png | width = 600px]]](../images/Zendesk_ETL_Example_02.png)
+[[[images/Zendesk_ETL_Example_02.png | width = 600px]]](images/Zendesk_ETL_Example_02.png)
