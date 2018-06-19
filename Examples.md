@@ -10,3 +10,7 @@ Some data types in Zendesk are constantly receiving new records or updates, such
 ## Loading Ticket Audits
 
 [[[images/Zendesk_ETL_Example_02.png | width = 600px]]](images/Zendesk_ETL_Example_02.png)
+
+## Sample PDI Jobs
+
+[Download](files/ZendeskExample.zip)
